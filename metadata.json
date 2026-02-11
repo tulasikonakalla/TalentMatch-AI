@@ -1,0 +1,7 @@
+{
+  "name": "TalentMatch AI - Resume Analyzer & Job Matcher",
+  "description": "A high-performance AI-driven platform for resume parsing, skill extraction, and semantic job matching using Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
